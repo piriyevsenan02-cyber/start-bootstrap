@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    align-items: center;
+    position: fixed;
+    z-index: 999;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+header .logo{
+    font-size: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+header ul{
+display: flex;
+list-style: none;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header ul li a{
+    text-decoration: none;
+    padding: 25px 20px;
+      display: inline-block;
+      font-weight: 600;
+      color: white;
+}
+#sectionOne{
+background-image:linear-gradient(to bottom, rgba(92, 77, 66, 0.8) 0%, rgba(92, 77, 66, 0.8) 100%
+100%
+), url(../../../../bg-masthead.jpg);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+height: 100vh;
+width: 100%;
+position: relative;
+}
+#sectionOne .box-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: white;
+}
+#sectionOne .box-text h1{
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+#sectionOne .box-text hr{
+    width: 60px;
+    margin: 25px auto;
+    background-color:orangered;
+    height: 3px;
+    border: none;
+}
+#sectionOne .box-text{
+    margin: 20px 0;
+}
+#sectionOne .box-text a{
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    background-color:orangered;
+    padding: 20px 25px;
+    margin-top: 20px;
+    display: inline-block;
+    border-radius: 8mm;
+    transition: 0.5s;
+}
+#sectionOne .box-text a:hover{
+    background-color: rgba(255, 68, 0, 0.61);
+}
